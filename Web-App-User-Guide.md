@@ -1,6 +1,6 @@
 # Introduction
 
-Thanks for being the first to try [Chain Line](https://chainline.co)!
+Thanks for being among the first to try [Chain Line](https://chainline.co)!
 
 There are three main journeys to go through in the interface. I'll go over what they are here in order to provide a brief overview of what you can do with the app.
 
@@ -77,7 +77,7 @@ You can see the funds you have reserved in the top header after you have logged 
 
 # Other links
 
-* Contracts repo wiki, with more technical information kind of bits (it's a work in progress):
+* Contracts repo wiki, with more technical information kind of bits:
 
   https://github.com/notatestuser/chainline-contracts-kt/wiki
 
