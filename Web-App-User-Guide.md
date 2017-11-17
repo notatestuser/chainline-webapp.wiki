@@ -44,11 +44,11 @@ Without further adieu, here is the user guide:
 
 1. Log into or create a wallet, same as before.
 
-2. Use the dropdown box on the home page to select the second option, which will take you to the travel creation page.
+2. Use the dropdown box on the home page to select the second option OR scroll to the bottom of the page and click the link that reads "Register your travel", which will take you to the travel creation page.
 
-3. Fill out the form.
+3. Fill out the form shown on that page.
 
-4. You will be taken to the tracking page after the blockchain invoke has been performed.
+4. You will be taken to the tracking status page after the blockchain invocation has been performed.
 
 ## Journey 3 - Tracking
 
