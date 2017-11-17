@@ -6,6 +6,10 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 I've really tried to make the UI intuitive so there shouldn't be much detail needed in this guide, so I'll keep it simple. Feel free to ask me (@tekn) on Slack if you need to know anything or if I can help with your testing.
 
+I _really_ wanted to make something that regular people could feel comfortable using, so that we can finally find uses for this blockchain thing.
+
+Without further adieu, here is the user guide:
+
 # Concepts
 
 * Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc. All legal here, though - the courier is well within their rights to reject a shipment if they do not agree to carry it. Their deposit will be refunded to them automatically as it is considered "reserved funds".
