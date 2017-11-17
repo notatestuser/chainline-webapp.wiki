@@ -34,6 +34,16 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 4. When you have created your demand you will be taken to the tracking page for that demand. The tracking page will tell you its status and whether it has been matched. Be sure to write down the "tracking ID" so that you can visit later if you have not been matched with a courier yet.
 
+5. To get your demand matched a travel the following conditions must be met:
+
+  * There must be a travel that expires *within* the expiry time of your demand with the *same* cities set.
+  * The maximum carry space of the travel must be greater than or equal to the "item size" you selected in your demand.
+  * Your "user reputation" score must be greater than or equal to the minimum requirement set in the travel.
+
+  You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page.
+
+6. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
+
 ## Journey 2 - Creating a Travel
 
 1. Log into or create a wallet, same as before.
@@ -44,7 +54,18 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 4. You will be taken to the tracking status page after the blockchain invocation has been performed.
 
-## Journey 3 - Tracking
+5. To get your travel matched a demand the following conditions must be met:
+
+  * There must be a demand that expires *after* the expiry time of your travel.
+  * The demand must be set up with the same cities that you chose in your travel.
+  * The "carry space" you selected must be able to accommodate the item size of a matchable demand.
+  * Your "user reputation" score must be greater than or equal to the minimum requirement selected in the demand.
+
+  You should collaborate with someone else to create a demand that satisfies these conditions, and then you will see the matched status on the tracking page.
+
+6. Follow the instructions on the tracking page to complete the exchange after a match. You will receive funds from the demand owner from the tracking page when the transaction is complete, and this will increase your reputation score.
+
+## Tracking
 
 1. Click "Tracking" in the top header bar. You will have to enter the tracking ID given to you when you created your Demand or Travel, and input the same cities you used before again in the popup.
 
@@ -52,9 +73,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 # Funds and Withdrawals
 
-You can see the funds you have reserved in the top header after you have logged in. The reserved funds are deducted from your actual balance so you're not seeing the actual balance of your address up there. You can expand that menu to see a readout of the reserved funds and also your reputation score.
-
-You can get this by interacting with the contract directly too, of course, by sending a string arg "wallet_getReservedGasBalance" along with with the script hash in an array.
+You can see the funds you have reserved in the top header after you have logged in. The reserved funds are deducted from your actual balance so you're not seeing the actual balance of your address in the typical sense. You can expand that menu to see a readout of the reserved funds and also your reputation score.
 
 # Other links
 
