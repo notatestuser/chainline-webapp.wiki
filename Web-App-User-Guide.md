@@ -8,7 +8,7 @@ I've really tried to make the UI intuitive so there shouldn't be much detail nee
 
 # Concepts
 
-* Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc, etc. All legal stuff though - the courier is well within their rights to reject a shipment if they do not want to carry it. Their deposit will be refunded to them automatically as it is considered "reserved funds".
+* Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc. All legal here, though - the courier is well within their rights to reject a shipment if they do not agree to carry it. Their deposit will be refunded to them automatically as it is considered "reserved funds".
 
 * Travel - A record of travel for a courier or shipping company, etc. This essentially records a few pieces of information like dates, their maximum carry space for items, user reputation required of the demand owner in order to make a match, etc.
 
