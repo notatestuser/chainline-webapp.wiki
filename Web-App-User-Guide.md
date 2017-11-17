@@ -40,7 +40,7 @@ There are three main journeys to go through in the interface. I'll go over what 
   * The maximum carry space of the travel must be greater than or equal to the "item size" you selected in your demand.
   * Your "user reputation" score must be greater than or equal to the minimum requirement set in the travel.
 
-  You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page.
+> You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page.
 
 6. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
 
@@ -61,7 +61,7 @@ There are three main journeys to go through in the interface. I'll go over what 
   * The "carry space" you selected must be able to accommodate the item size of a matchable demand.
   * Your "user reputation" score must be greater than or equal to the minimum requirement selected in the demand.
 
-  You should collaborate with someone else to create a demand that satisfies these conditions, and then you will see the matched status on the tracking page.
+> You should collaborate with someone else to create a demand that satisfies these conditions, and then you will see the matched status on the tracking page.
 
 6. Follow the instructions on the tracking page to complete the exchange after a match. You will receive funds from the demand owner from the tracking page when the transaction is complete, and this will increase your reputation score.
 
