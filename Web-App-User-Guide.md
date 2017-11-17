@@ -56,6 +56,8 @@ I've really tried to make the UI intuitive so there shouldn't be much detail nee
 
 You can see the funds you have reserved in the top header after you have logged in. The reserved funds are deducted from your actual balance so you're not seeing the actual balance of your address up there. You can expand that menu to see a readout of the reserved funds and also your reputation score.
 
+You can get this by interacting with the contract directly too, of course, by sending a string arg "wallet_getReservedGasBalance" along with with the script hash in an array.
+
 # Closing remarks
 
 This has been a really interesting challenge, and I really wanted to go all out and make something useful in the sea of exchanges/speculation/etc. There are so many things I've learned along the way and hope to get an article out on Medium as soon as possible and also commit back all of the changes I've made to CoZ/Neo projects locally on my computer but didn't have time to refine into pull requests!
@@ -67,3 +69,7 @@ Cheers guys, this has been awesome and I hope you like the idea.
 * Contracts repo wiki, with more technical information kind of bits (it's a work in progress):
 
   https://github.com/notatestuser/chainline-contracts-kt/wiki
+
+* Source code documentation - javadoc style
+
+  https://notatestuser.github.io/chainline-contracts-kt/chainline-contracts/chainline.contracts/index.html
