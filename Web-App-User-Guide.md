@@ -28,13 +28,15 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 1. First you'll want to log into or create a wallet. Click the button in the far top right corner and use the options to create one. The wallet is not sent to a server and all processing happens on the front-end.
 
-2. Use the dropdown box on the home page to select the first option, which will take you to the demand creation page.
+2. Send enough GAS to this wallet to create a demand. Click "Receive" at the top to see your address. GAS needed: <item value> + 4 GAS fee + invocation GAS cost. You can leave this until after step 4 if you would like to know exactly how much you need - the form will tell you.
 
-3. Fill in all of the details on the form. It should be pretty self-explanatory. Any GAS you have to pay to make the creation process go through are explained to you in the UI.
+3. Use the dropdown box on the home page to select the first option, which will take you to the demand creation page.
 
-4. When you have created your demand you will be taken to the tracking page for that demand. The tracking page will tell you its status and whether it has been matched. Be sure to write down the "tracking ID" so that you can visit later if you have not been matched with a courier yet.
+4. Fill in all of the details on the form. It should be pretty self-explanatory. Any GAS you have to pay to make the creation process go through are explained to you in the UI.
 
-5. To get your demand matched a travel the following conditions must be met:
+5. When you have created your demand you will be taken to the tracking page for that demand. The tracking page will tell you its status and whether it has been matched. Be sure to write down the "tracking ID" so that you can visit later if you have not been matched with a courier yet.
+
+6. To get your demand matched a travel the following conditions must be met:
 
   * There must be a travel that expires *within* the expiry time of your demand with the *same* cities set.
   * The maximum carry space of the travel must be greater than or equal to the "item size" you selected in your demand.
@@ -42,19 +44,21 @@ There are three main journeys to go through in the interface. I'll go over what 
 
   You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page.
 
-6. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
+7. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
 
 ## Journey 2 - Creating a Travel
 
 1. Log into or create a wallet, same as before.
 
-2. Use the dropdown box on the home page to select the second option OR scroll to the bottom of the page and click the link that reads "Register your travel", which will take you to the travel creation page.
+2. Send enough GAS to this wallet to create a demand. Click "Receive" at the top to see your address. GAS needed: 2 GAS deposit + invocation GAS cost. You can leave this until after step 4 if you would like to know exactly how much you need - the form will tell you.
 
-3. Fill out the form shown on that page.
+3. Use the dropdown box on the home page to select the second option OR scroll to the bottom of the page and click the link that reads "Register your travel", which will take you to the travel creation page.
 
-4. You will be taken to the tracking status page after the blockchain invocation has been performed.
+4. Fill out the form shown on that page.
 
-5. To get your travel matched a demand the following conditions must be met:
+5. You will be taken to the tracking status page after the blockchain invocation has been performed.
+
+6. To get your travel matched a demand the following conditions must be met:
 
   * There must be a demand that expires *after* the expiry time of your travel.
   * The demand must be set up with the same cities that you chose in your travel.
@@ -63,7 +67,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 
   You should collaborate with someone else to create a demand that satisfies these conditions, and then you will see the matched status on the tracking page.
 
-6. Follow the instructions on the tracking page to complete the exchange after a match. You will receive funds from the demand owner from the tracking page when the transaction is complete, and this will increase your reputation score.
+7. Follow the instructions on the tracking page to complete the exchange after a match. You will receive funds from the demand owner from the tracking page when the transaction is complete, and this will increase your reputation score.
 
 ## Tracking Journey
 
