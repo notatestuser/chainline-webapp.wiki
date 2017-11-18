@@ -65,7 +65,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 6. Follow the instructions on the tracking page to complete the exchange after a match. You will receive funds from the demand owner from the tracking page when the transaction is complete, and this will increase your reputation score.
 
-## Tracking
+## Tracking Journey
 
 1. Click "Tracking" in the top header bar. You will have to enter the tracking ID given to you when you created your Demand or Travel, and input the same cities you used before again in the popup.
 
