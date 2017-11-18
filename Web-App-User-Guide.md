@@ -79,7 +79,7 @@ Learn more about the [Smart Wallet](https://github.com/notatestuser/chainline-co
 
 # Other links
 
-* Contracts repo wiki, with more technical information and implementation notes:
+* Contracts repository wiki with more technical information and implementation notes:
 
   https://github.com/notatestuser/chainline-contracts-kt/wiki
 
