@@ -75,6 +75,8 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 You can see the funds you have reserved in the top header after you have logged in. The reserved funds are deducted from your actual balance so you're not seeing the actual balance of your address in the typical sense. You can expand that menu to see a readout of the reserved funds and also your reputation score.
 
+Learn more about the [Smart Wallet](https://github.com/notatestuser/chainline-contracts-kt/wiki/Smart-Wallet) and [Reserved Funds](https://github.com/notatestuser/chainline-contracts-kt/wiki/Reserved-Funds)
+
 # Other links
 
 * Contracts repo wiki, with more technical information kind of bits:
