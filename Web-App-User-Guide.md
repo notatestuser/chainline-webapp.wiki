@@ -28,7 +28,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 1. First you'll want to log into or create a wallet. Click the button in the far top right corner and use the options to create one. The wallet is not sent to a server and all processing happens on the front-end.
 
-2. Send enough GAS to this wallet to create a demand. Click "Receive" at the top to see your address. GAS needed: <item value> + 4 GAS fee + invocation GAS cost. You can leave this until after step 4 if you would like to know exactly how much you need - the form will tell you.
+2. Send enough GAS to this wallet to create a demand. Click "Receive" at the top to see your address. GAS needed: [item value] + 4 GAS fee + invocation GAS cost. You can leave this until after step 4 if you would like to know exactly how much you need - the form will tell you.
 
 3. Use the dropdown box on the home page to select the first option, which will take you to the demand creation page.
 
