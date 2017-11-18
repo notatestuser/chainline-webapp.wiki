@@ -61,7 +61,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 6. To get your travel matched a demand the following conditions must be met:
 
   * There must be a demand that expires *after* the expiry time of your travel.
-  * The demand must be set up with the same cities that you chose in your travel.
+  * The demand must be present with the same cities that you chose in your travel.
   * The "carry space" you selected must be able to accommodate the item size of a matchable demand.
   * Your "user reputation" score must be greater than or equal to the minimum requirement selected in the demand.
 
