@@ -24,6 +24,8 @@ There are three main journeys to go through in the interface. I'll go over what 
 * You are a courier / traveller who has the capacity to transport those items (they could be an individual or a shipping company).
 * You are someone who wants to track one of the above, either a third party or the original creator.
 
+It is recommended that you find a partner to do each journey (one demand, one travel) so that you can get a match and see the progression through the states from both ends. Just make sure that your parameters match up (these are described in step #6 in each of the journeys below).
+
 ## Journey 1 - Creating a Demand
 
 1. First you'll want to log into or create a wallet. Click the button in the far top right corner and use the options to create one. The wallet is not sent to a server and all processing happens on the front-end.
