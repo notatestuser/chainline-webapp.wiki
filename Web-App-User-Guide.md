@@ -18,6 +18,15 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 * Reputation - A user's reputation score, incremented automatically each time they participate in a successful transaction.
 
+# Shortcuts (Demo Links)
+
+If you don't have TestNet GAS or want to quickly take a look at some various matching states, check out these links:
+
+* [Tracking - Travel, Match Pending](https://chainline.co/track/99b20c5a00a25c7e02/Londone2/Tokyoe2)
+* [Tracking - Demand, Matched](https://chainline.co/track/7c400e5a004a1f5a01/E2E2/E2E3)
+* [Tracking - Demand, Complete Transaction](https://chainline.co/track/d1a1105a80551b5a01/E2E1901/E2E1902)
+* [Tracking - Expired](https://chainline.co/track/64d90e5a60cc0f5a02/E2E1601/E2E1602)
+
 # User Journeys
 
 * You are a "demand owner" looking to ship a product from elsewhere to your location.
