@@ -38,13 +38,13 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 5. When you have created your demand you will be taken to the tracking page for that demand. The tracking page will tell you its status and whether it has been matched. Be sure to write down the "tracking ID" so that you can visit later if you have not been matched with a courier yet.
 
-6. To get your demand matched a travel the following conditions must be met:
+6. To get your demand matched with a travel the following conditions must be met:
 
   * There must be a travel that expires *within* the expiry time of your demand with the *same* cities set.
   * The maximum carry space of the travel must be greater than or equal to the "item size" you selected in your demand.
   * Your "user reputation" score must be greater than or equal to the minimum requirement set in the travel.
 
-  You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page.
+  You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page, or do it in another browser tab.
 
 7. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
 
@@ -56,7 +56,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 3. Use the dropdown box on the home page to select the second option OR scroll to the bottom of the page and click the link that reads "Register your travel", which will take you to the travel creation page.
 
-4. Fill out the form shown on that page.
+4. Fill out the form shown on that page. **Please use Chrome or a Chromium-based browser for this form. Other browsers do not seem to support the datetime-local input control used on this page very well.**
 
 5. You will be taken to the tracking status page after the blockchain invocation has been performed.
 
