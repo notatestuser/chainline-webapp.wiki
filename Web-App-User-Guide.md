@@ -52,7 +52,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 1. Log into or create a wallet, same as before.
 
-2. Send enough GAS to this wallet to create a demand. Click "Receive" at the top to see your address. GAS needed: 2 GAS deposit + invocation GAS cost. You can leave this until after step 4 if you would like to know exactly how much you need - the form will tell you.
+2. Send enough GAS to this wallet to create a travel. Click "Receive" at the top to see your address. GAS needed: 2 GAS deposit + invocation GAS cost. You can leave this until after step 4 if you would like to know exactly how much you need - the form will tell you.
 
 3. Use the dropdown box on the home page to select the second option OR scroll to the bottom of the page and click the link that reads "Register your travel", which will take you to the travel creation page.
 
