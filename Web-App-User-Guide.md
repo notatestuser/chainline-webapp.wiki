@@ -14,7 +14,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 * Tracking - You can track either the Demand or Travel mentioned above using the tracking ID given to you upon creating a Demand or Travel.
 
-* Reserved Funds - Reserved Funds are a portion of a wallet's balance that cannot be spent for a certain period of time unless sent to their intended recipient. Permission to make any withdrawal of funds is either granted or denied by the central "hub" contract which each verification script "calls home" to upon processing a withdrawal from a user's wallet. If there are actively reserved funds held on the account and the withdrawal amount exceeds the available balance ("effective balance") the request is rejected and the transaction cannot proceed.
+* Reserved Funds - A portion of a wallet's balance that cannot be spent for a certain period of time unless sent to their intended recipient. Permission to make any withdrawal of funds is either granted or denied by the central "hub" contract which each verification script "calls home" to upon processing a withdrawal from a user's wallet. If there are actively reserved funds held on the account and the withdrawal amount exceeds the available balance ("effective balance") the request is rejected and the transaction cannot proceed.
 
 * Reputation - A user's reputation score, incremented automatically each time they participate in a successful transaction.
 
