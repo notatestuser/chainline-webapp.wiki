@@ -8,13 +8,13 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 * Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc. All legal here, though - the courier is well within their rights to reject a shipment if they do not agree to carry it. Their deposit will be refunded to them automatically as it is considered "reserved funds".
 
-* Travel - A record of travel for a courier or shipping company. This essentially records a few pieces of information like dates, their maximum carry space for items, user reputation required of the demand owner in order to make a match, etc.
+* Travel - A record of travel for a courier or shipping company. This essentially records information such as dates, their maximum carry space for items and the user reputation required of the demand owner in order to make a match.
 
 * Match - The association of a Demand to a Travel, performed automatically by the contract.
 
-* Tracking - You can track either the Demand or Travel mentioned above using the tracking page in the header.
+* Tracking - You can track either the Demand or Travel mentioned above using the tracking ID given to you upon creating a Demand or Travel.
 
-* Reserved Funds - This system can work because funds are reserved in the user's "smart wallet" and are not actually sent to any other party until the transaction has been completed. It does through through the use of a custom verify script that uses an appcall to "ask" the central contract if the user can withdraw gas out.
+* Reserved Funds - Reserved Funds are a portion of a wallet's balance that cannot be spent for a certain period of time unless sent to their intended recipient. Permission to make any withdrawal of funds is either granted or denied by the central "hub" contract which each verification script "calls home" to upon processing a withdrawal from a user's wallet. If there are actively reserved funds held on the account and the withdrawal amount exceeds the available balance ("effective balance") the request is rejected and the transaction cannot proceed.
 
 * Reputation - A user's reputation score, incremented automatically each time they participate in a successful transaction.
 
