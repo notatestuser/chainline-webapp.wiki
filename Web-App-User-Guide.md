@@ -8,7 +8,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 * Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc. All legal here, though - the courier is well within their rights to reject a shipment if they do not agree to carry it. Their deposit will be refunded to them automatically as it is considered "reserved funds".
 
-* Travel - A record of travel for a courier or shipping company, etc. This essentially records a few pieces of information like dates, their maximum carry space for items, user reputation required of the demand owner in order to make a match, etc.
+* Travel - A record of travel for a courier or shipping company. This essentially records a few pieces of information like dates, their maximum carry space for items, user reputation required of the demand owner in order to make a match, etc.
 
 * Match - The association of a Demand to a Travel, performed automatically by the contract.
 
