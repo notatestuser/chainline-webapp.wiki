@@ -47,6 +47,8 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 5. When you have created your demand you will be taken to the tracking page for that demand. The tracking page will tell you its status and whether it has been matched. Be sure to write down the "tracking ID" so that you can visit later if you have not been matched with a courier yet.
 
+  The value of the item and the reward fee (4 GAS) will now show as **"reserved"** in your wallet and cannot be transferred out until completion or expiry of the transaction.
+
 6. To get your demand matched with a travel the following conditions must be met:
 
   * There must be a travel that expires *within* the expiry time of your demand with the *same* cities set.
@@ -68,6 +70,8 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 4. Fill out the form shown on that page. **Please use Chrome or a Chromium-based browser for this form. Other browsers do not seem to support the datetime-local input control used on this page very well.**
 
 5. You will be taken to the tracking status page after the blockchain invocation has been performed.
+
+  The deposit (2 GAS) will now show as **"reserved"** in your wallet and cannot be transferred out until completion or expiry of the transaction.
 
 6. To get your travel matched a demand the following conditions must be met:
 
