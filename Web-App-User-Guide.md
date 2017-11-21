@@ -67,7 +67,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 3. Use the dropdown box on the home page to select the second option OR scroll to the bottom of the page and click the link that reads "Register your travel", which will take you to the travel creation page.
 
-4. Fill out the form shown on that page. **Please use Chrome or a Chromium-based browser for this form. Other browsers do not seem to support the datetime-local input control used on this page very well.**
+4. Fill out the form shown on that page. **Please use Chrome or a Chromium-based browser for this form. Other browsers do not seem to adequately support the datetime-local input control used on this page.**
 
 5. You will be taken to the tracking status page after the blockchain invocation has been performed.
 
