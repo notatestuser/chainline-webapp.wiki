@@ -6,7 +6,7 @@ There are three main journeys to try in the web app interface. I'll go over what
 
 ## Concepts
 
-* Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc. The courier is well within their rights to reject a shipment if they do not agree to carry it. Their deposit will be refunded to them automatically as it is considered "reserved funds".
+* Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc. The courier is well within their rights to reject a shipment if they do not agree to carry it, so only legal and above board demands will become complete transactions.
 
 * Travel - A record of travel for a courier or shipping company. This essentially records information such as dates, their maximum carry space for items and the user reputation required of the demand owner in order to make a match.
 
