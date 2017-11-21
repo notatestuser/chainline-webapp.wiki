@@ -59,7 +59,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 > Note: You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page. Alternatively, do it in another browser tab.
 
-7. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
+7. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet and increase each participant's reputation scores.
 
 ### Journey 2 - Creating a Travel
 
