@@ -47,7 +47,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 5. When you have created your demand you will be taken to the tracking page for that demand. The tracking page will tell you its status and whether it has been matched. Be sure to write down the "tracking ID" so that you can visit later if you have not been matched with a courier yet.
 
-  The value of the item and the reward fee (4 GAS) will now show as **"reserved"** in your wallet and cannot be transferred out until completion or expiry of the transaction.
+> Note: The value of the item and the reward fee (4 GAS) will now show as **"reserved"** in your wallet and cannot be transferred out until completion or expiry of the transaction.
 
 6. To get your demand matched with a travel the following conditions must be met:
 
@@ -55,7 +55,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
   * The maximum carry space of the travel must be greater than or equal to the "item size" you selected in your demand.
   * Your "user reputation" score must be greater than or equal to the minimum requirement set in the travel.
 
-  You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page, or do it in another browser tab.
+> Note: You should collaborate with someone else to create a travel that satisfies these conditions, and then you will see the matched status on the tracking page. Alternatively, do it in another browser tab.
 
 7. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
 
@@ -71,7 +71,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 5. You will be taken to the tracking status page after the blockchain invocation has been performed.
 
-  The deposit (2 GAS) will now show as **"reserved"** in your wallet and cannot be transferred out until completion or expiry of the transaction.
+> Note: The deposit (2 GAS) will now show as **"reserved"** in your wallet and cannot be transferred out until completion or expiry of the transaction.
 
 6. To get your travel matched a demand the following conditions must be met:
 
@@ -80,7 +80,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
   * The "carry space" you selected must be able to accommodate the item size of a matchable demand.
   * Your "user reputation" score must be greater than or equal to the minimum requirement selected in the demand.
 
-  You should collaborate with someone else to create a demand that satisfies these conditions, and then you will see the matched status on the tracking page.
+> Note: It is recommended that you collaborate with someone else to create a demand that satisfies these conditions, and then you will see the matched status on the tracking page. Alternatively, do it in another browser tab.
 
 7. Follow the instructions on the tracking page to complete the exchange after a match. You will receive funds from the demand owner from the tracking page when the transaction is complete, and this will increase your reputation score.
 
