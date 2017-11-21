@@ -2,7 +2,7 @@
 
 Thanks for being among the first to try [Chain Line](https://chainline.co)!
 
-There are three main journeys to go through in the interface. I'll go over what they are here in order to provide a brief overview of what you can do with the app.
+There are three main journeys to try in the web app interface. I'll go over what they are here in order to provide a brief overview of what you can do with the app.
 
 ## Concepts
 
