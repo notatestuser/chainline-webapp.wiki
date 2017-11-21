@@ -4,7 +4,7 @@ Thanks for being among the first to try Chain Line!
 
 Chain Line is a trustless peer-to-peer shipping network powered by a smart contract.
 
-There are three main journeys to try in the web app interface. I'll go over what they are here in order to provide a brief overview of what you can do with the app and contract.
+There are three main journeys to try in the web app interface. This guide will touch upon what those are in order to provide a brief overview of what you can do with Chain Line and its smart contract.
 
 ## Concepts
 
