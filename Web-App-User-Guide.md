@@ -1,10 +1,10 @@
-# Introduction
+## Introduction
 
 Thanks for being among the first to try [Chain Line](https://chainline.co)!
 
 There are three main journeys to go through in the interface. I'll go over what they are here in order to provide a brief overview of what you can do with the app.
 
-# Concepts
+## Concepts
 
 * Demand - A request for a shipment to be made. This could be for a product, a package from a friend, etc. All legal here, though - the courier is well within their rights to reject a shipment if they do not agree to carry it. Their deposit will be refunded to them automatically as it is considered "reserved funds".
 
@@ -18,7 +18,7 @@ There are three main journeys to go through in the interface. I'll go over what 
 
 * Reputation - A user's reputation score, incremented automatically each time they participate in a successful transaction.
 
-# Shortcuts (Demo Links)
+## Shortcuts (Demo Links)
 
 If you don't have TestNet GAS or want to quickly take a look at some various matching states, check out these links:
 
@@ -27,7 +27,7 @@ If you don't have TestNet GAS or want to quickly take a look at some various mat
 * [Tracking - Demand, Complete Transaction](https://chainline.co/track/d1a1105a80551b5a01/E2E1901/E2E1902)
 * [Tracking - Expired](https://chainline.co/track/64d90e5a60cc0f5a02/E2E1601/E2E1602)
 
-# User Journeys
+## User Journeys
 
 * You are a "demand owner" looking to ship a product from elsewhere to your location.
 * You are a courier / traveller who has the capacity to transport those items (they could be an individual or a shipping company).
@@ -35,7 +35,7 @@ If you don't have TestNet GAS or want to quickly take a look at some various mat
 
 It is recommended that you find a partner to do each journey (one demand, one travel) so that you can get a match and see the progression through the states from both ends. Just make sure that your parameters match up (these are described in step #6 in each of the journeys below).
 
-## Journey 1 - Creating a Demand
+### Journey 1 - Creating a Demand
 
 1. First you'll want to log into or create a wallet. Click the button in the far top right corner and use the options to create one. The wallet is not sent to a server and all processing happens on the front-end.
 
@@ -59,7 +59,7 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 7. Follow the instructions on the tracking page to complete the exchange after a match. You will send the funds to the traveller from the tracking page when the transaction is complete. This will "unlock" the reserved funds held on your wallet, and this will increase your reputation score.
 
-## Journey 2 - Creating a Travel
+### Journey 2 - Creating a Travel
 
 1. Log into or create a wallet, same as before.
 
@@ -84,19 +84,19 @@ It is recommended that you find a partner to do each journey (one demand, one tr
 
 7. Follow the instructions on the tracking page to complete the exchange after a match. You will receive funds from the demand owner from the tracking page when the transaction is complete, and this will increase your reputation score.
 
-## Tracking Journey
+### Tracking Journey
 
 1. Click "Tracking" in the top header bar. You will have to enter the tracking ID given to you when you created your Demand or Travel, and input the same cities you used before again in the popup.
 
   Alternatively, you can save the URL that it takes you to when the demand or travel is created, and going back to that will take you to the same tracking page you saw before.
 
-# Funds and Withdrawals
+## Funds and Withdrawals
 
 You can see the funds you have reserved in the top header after you have logged in. The reserved funds are deducted from your address's actual balance. You can expand that menu to see a readout of the reserved funds and also your reputation score.
 
 Learn more about the [Smart Wallet](https://github.com/notatestuser/chainline-contracts-kt/wiki/Smart-Wallet) and [Reserved Funds](https://github.com/notatestuser/chainline-contracts-kt/wiki/Reserved-Funds)
 
-# Other links
+## Other links
 
 * Contracts repository wiki with more technical information and implementation notes:
 
