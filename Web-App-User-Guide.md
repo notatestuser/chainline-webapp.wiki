@@ -1,6 +1,6 @@
 ## Introduction
 
-Thanks for being among the first to try [Chain Line](https://chainline.co)!
+Thanks for being among the first to try Chain Line!
 
 Chain Line is a trustless peer-to-peer shipping network powered by a smart contract.
 
