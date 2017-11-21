@@ -100,7 +100,7 @@ Any funds that are reserved by the Chain Line hub contract are still present in 
 
 Learn more about the [Smart Wallet](https://github.com/notatestuser/chainline-contracts-kt/wiki/Smart-Wallet) and [Reserved Funds](https://github.com/notatestuser/chainline-contracts-kt/wiki/Reserved-Funds)
 
-## Other links
+## Other Links
 
 * Contracts repository wiki with more technical information and implementation notes:
 
